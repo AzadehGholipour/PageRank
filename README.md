@@ -1,3 +1,5 @@
+# PageRank
+
 - [Introduction](#introduction)
 - [Distinctiveness and Complexity](#distinctiveness-and-complexity)
 - [Functions](#functions)
